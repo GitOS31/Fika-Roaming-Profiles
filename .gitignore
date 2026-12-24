@@ -1,0 +1,12 @@
+bin/
+obj/
+backups/
+local-backups/
+roaming-sync-settings.json
+*.user
+*.suo
+*.log
+*.zip
+.vs/
+.idea/
+.vscode/

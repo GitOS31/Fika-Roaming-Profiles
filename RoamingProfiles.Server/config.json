@@ -1,0 +1,9 @@
+{
+  "enabled": true,
+  "syncSecret": "",
+  "allowUploadNewProfiles": true,
+  "allowOverwriteExistingProfiles": true,
+  "syncKordBreachSeasonalData": true,
+  "maxBackupsPerProfile": 10,
+  "verboseLogging": true
+}
